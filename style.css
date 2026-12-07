@@ -1,0 +1,483 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fffaf3;
+    color: #54202c;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+
+.navbar {
+    background: #4a1424;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px #0002;
+}
+
+.logo {
+    color: #e9c77d;
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-links button {
+    border: none;
+    background: transparent;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-links button:hover {
+    color: #e9c77d;
+    transform: translateY(-3px);
+}
+
+/* Pages */
+
+.page {
+    display: none;
+    min-height: 90vh;
+    padding: 60px 7%;
+    animation: pageReveal 0.8s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes pageReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Home */
+
+.hero {
+    min-height: 680px;
+    border: 2px solid #c9a45e;
+    border-radius: 12px;
+    background:
+        linear-gradient(#fffaf0dd, #fffaf0e8),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600")
+        center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 15px;
+    box-shadow: 0 10px 35px #56202c22;
+}
+
+.royal-label {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: #9a7130;
+    margin-bottom: 20px;
+    animation: fadeIn 2s;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 7vw, 75px);
+    color: #54202c;
+}
+
+.hero h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    color: #a33d5a;
+    margin-top: 10px;
+}
+
+.and {
+    color: #c69b50;
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+}
+
+.hero-text {
+    max-width: 550px;
+    line-height: 2;
+    margin: 20px;
+    color: #75545b;
+}
+
+.date-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #c69b50;
+    border-bottom: 1px solid #c69b50;
+    padding: 15px 30px;
+    margin: 15px;
+    color: #75402f;
+}
+
+.date-box span {
+    font-size: 55px;
+    font-family: 'Playfair Display', serif;
+}
+
+.gold-btn {
+    background: #701e38;
+    color: white;
+    border: 1px solid #d5ad67;
+    padding: 14px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.4s;
+    letter-spacing: 1px;
+}
+
+.gold-btn:hover {
+    background: #c09a50;
+    transform: scale(1.06);
+    box-shadow: 0 5px 20px #c09a5070;
+}
+
+.hero-bottom {
+    text-align: center;
+    padding: 25px;
+    color: #9c7339;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+/* Headings */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #bd9651;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.section-heading h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 7vw, 70px);
+    color: #701e38;
+    margin-top: 10px;
+}
+
+/* Congratulations */
+
+.couple-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    text-align: center;
+    background: white;
+    border: 2px solid #d5b46f;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px #56202c18;
+    animation: float 4s infinite ease-in-out;
+}
+
+.couple-photo img {
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid #d5b46f;
+}
+
+.couple-card h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: #a23c5b;
+    margin: 20px;
+}
+
+.couple-card p {
+    line-height: 2;
+    color: #775c60;
+    margin: 12px;
+}
+
+.couple-card h3 {
+    color: #8c344d;
+    font-family: 'Playfair Display', serif;
+}
+
+.heart {
+    color: #c44d70;
+    font-size: 30px;
+    margin: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+/* Events */
+
+.event-content,
+.baraat-card {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border: 1px solid #d5b46f;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #56202c15;
+}
+
+.event-content img,
+.baraat-image img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    display: block;
+}
+
+.event-text,
+.baraat-message {
+    padding: 35px;
+    text-align: center;
+}
+
+.event-text h2,
+.baraat-message h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #a23c5b;
+    font-size: 48px;
+}
+
+.event-text p,
+.baraat-message p {
+    line-height: 2;
+    margin: 15px;
+}
+
+.decor,
+.fireworks {
+    font-size: 32px;
+    margin: 20px;
+    animation: float 3s infinite;
+}
+
+/* Gallery */
+
+.gallery {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid #d3b36e;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 30px #701e3840;
+}
+
+.gallery-note {
+    text-align: center;
+    margin: 30px;
+    color: #9d6b47;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+}
+
+/* Wishes */
+
+.wish-card {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.envelope {
+    position: relative;
+    width: 230px;
+    height: 155px;
+    background: #8d344d;
+    margin: 40px auto;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px #0002;
+    animation: float 3s infinite;
+}
+
+.envelope-top {
+    position: absolute;
+    inset: 0;
+    background: #bd6a7e;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 45px;
+    z-index: 2;
+}
+
+.letter {
+    display: none;
+    background: #fff;
+    border: 2px solid #d3b36e;
+    padding: 35px;
+    margin: 25px auto;
+    border-radius: 12px;
+    line-height: 2;
+    box-shadow: 0 10px 30px #0001;
+}
+
+.letter.show {
+    display: block;
+    animation: pageReveal 1s;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #a23c5b;
+    font-size: 35px;
+}
+
+.letter h3 {
+    color: #bd9651;
+    margin-top: 20px;
+}
+
+.signature {
+    margin-top: 15px;
+}
+
+/* Floating Decorations */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: falling linear forwards;
+}
+
+@keyframes falling {
+    to {
+        transform: translateY(110vh) rotate(600deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: #4a1424;
+    color: #f2d9a0;
+    padding: 30px;
+    line-height: 2;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .nav-links button {
+        font-size: 10px;
+        padding: 7px;
+    }
+
+    .page {
+        padding: 35px 5%;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 240px;
+    }
+
+    .couple-card {
+        padding: 20px;
+    }
+
+    .couple-photo img {
+        height: 220px;
+    }
+
+}
